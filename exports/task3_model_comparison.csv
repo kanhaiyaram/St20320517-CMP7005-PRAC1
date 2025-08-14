@@ -1,0 +1,4 @@
+model,best_params,cv_best_rmse,test_mae,test_rmse,test_r2
+RandomForest,"{'model__n_estimators': 200, 'model__min_samples_split': 2, 'model__max_depth': None}",24.22379941502145,15.23417282672038,29.973276426415396,0.9305684262009476
+GradientBoosting,"{'model__subsample': 0.8, 'model__n_estimators': 200, 'model__max_depth': 3, 'model__learning_rate': 0.1}",24.573842954909477,16.51569277400254,31.79457427503316,0.9218741779655609
+ElasticNet,"{'model__alpha': 0.01, 'model__l1_ratio': 0.9}",26.962757081198017,19.51088537691298,35.86932140190914,0.9005660040904067
